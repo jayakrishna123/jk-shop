@@ -1,0 +1,70 @@
+.app-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: 'Outfit', sans-serif;
+    user-select: none;
+}
+
+.logo-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: white;
+    font-weight: 800;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(30, 58, 138, 0.3);
+}
+
+.logo-monogram {
+    z-index: 2;
+    background: linear-gradient(to right, #ffffff, #e2e8f0);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.05em;
+}
+
+.logo-text {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-text-main);
+}
+
+/* Variants */
+.logo-light .logo-text {
+    color: white;
+}
+
+/* Sizes */
+.logo-small .logo-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+}
+
+.logo-small .logo-text {
+    font-size: 1.125rem;
+}
+
+.logo-medium .logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+}
+
+.logo-medium .logo-text {
+    font-size: 1.5rem;
+}
+
+.logo-large .logo-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+}
+
+.logo-large .logo-text {
+    font-size: 2rem;
+}
